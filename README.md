@@ -1,6 +1,6 @@
 # Overpass API queries
 
-A collection of useful OVerpass API queries
+A collection of useful Overpass API queries
 
 ## Public transport
 
