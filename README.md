@@ -2,6 +2,11 @@
 
 A collection of useful Overpass API queries
 
+## Policies
+
+- No AI/LLM use of any kind.
+- No bigotry of any kind.
+
 ## Public transport
 
 ### Busses
